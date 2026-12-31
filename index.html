@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mulai dari Aku</title>
+<meta name="description" content="Gerakan mahasiswa membangun budaya antikorupsi: cek diri, berani menolak, dan jalankan satu janji selama 7 hari.">
+<meta property="og:title" content="Mulai dari Aku">
+<meta property="og:description" content="Cek diri, berani menolak, lalu jalankan satu janji selama 7 hari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pen:#1b3fc4;--deep:#122a86;--ink:#141a33;--mark:#ffe14a;--line:#b9c4ec;--soft:#e9edfc}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,20px)}
+.in{max-width:1120px;margin:auto}
+.blue{background:var(--pen);color:#fff}
+.yellow{background:var(--mark)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.01em;max-width:22ch}
+h3{font-size:22px;line-height:1.25}
+.lead{margin-top:16px;max-width:58ch}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin-bottom:clamp(28px,5vw,56px)}
+nav b{font-size:20px;margin-right:auto}
+nav a{color:inherit;padding:10px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+button,.btn{font:inherit;font-weight:700;min-height:48px;padding:10px 22px;border:2px solid var(--ink);border-radius:6px;background:var(--mark);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{background:#fff}
+.alt{background:#fff}.alt:hover{background:var(--soft)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #ff5a36;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.sheet{background:#fff;color:var(--ink);padding:24px 22px 28px;transform:rotate(2deg);box-shadow:14px 16px 0 var(--deep)}
+.sheet p{font-weight:700;font-size:18px;margin-bottom:12px}
+.sheet table{width:100%;border-collapse:collapse;font-size:15px}
+.sheet th,.sheet td{border:1.5px solid var(--line);padding:8px 10px;text-align:left;height:50px}
+.sheet th{height:auto;background:var(--soft)}
+.sig{font:600 27px/1 Caveat,cursive;color:var(--pen)}
+.sheet .me td{background:var(--mark)}
+.panel{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:clamp(20px,3vw,36px);margin-top:32px}
+.opts{display:grid;gap:10px;margin-top:20px}
+.opts button{background:#fff;text-align:left;font-weight:500}
+.opts button:hover,.opts button[aria-pressed=true]{background:var(--mark)}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+progress{width:100%;height:10px;accent-color:var(--pen);margin:8px 0 22px}
+.chat{background:#dcf5d3;border-radius:14px 14px 2px 14px;padding:18px 20px;font-size:19px;margin-top:14px}
+.small{font-size:15px;margin-top:12px}
+label{font-weight:700;display:block}
+input[type=text]{font:inherit;width:100%;min-height:48px;padding:8px 14px;border:2px solid var(--ink);border-radius:6px;margin-top:6px}
+canvas{width:100%;max-width:400px;height:auto;display:block;margin:auto}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:14px}
+.days button{padding:4px 0;background:#fff}
+.days button[aria-pressed=true]{background:var(--pen);color:#fff}
+.stat{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 24px;align-items:center;margin-top:26px}
+.stat strong{font-size:40px;line-height:1}
+.bar{height:16px;background:var(--soft);margin-top:8px}.bar i{display:block;height:100%;background:var(--pen)}
+blockquote{margin:0;font-size:clamp(24px,3.2vw,36px);line-height:1.25;font-weight:500;max-width:30ch}
+footer a,.src a{color:inherit}
+@media(max-width:760px){.hero,.split{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}.stat{grid-template-columns:minmax(0,1fr)}nav b{width:100%}.sheet{transform:none;box-shadow:8px 9px 0 var(--deep)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band blue"><div class="in">
+<nav aria-label="Utama"><b>Mulai dari Aku</b><a href="#cek">Cek diri</a><a href="#nolak">Berani nolak</a><a href="#janji">Janji 7 hari</a><a href="#data">Data</a></nav>
+<div class="hero">
+<div>
+<h1>Titip absen itu kecil. Jadi terbiasa itu masalahnya.</h1>
+<p class="lead">Banyak dari kita tahu itu salah, tapi semua orang melakukannya dan menolak teman rasanya canggung. Di sini kamu bisa mengecek kebiasaanmu, menemukan cara menolak, dan memulai satu perubahan kecil.</p>
+<div class="row"><a class="btn" href="#cek">Cek diri, 1 menit</a></div>
+</div>
+<div class="sheet" role="img" aria-label="Ilustrasi daftar hadir: tiga tanda tangan ditulis oleh orang yang sama, satu baris kosong untukmu">
+<p>Daftar hadir (ilustrasi)</p>
+<table aria-hidden="true"><tr><th>No</th><th>Nama</th><th>Tanda tangan</th></tr>
+<tr><td>1</td><td>Teman A</td><td class="sig">hadir~</td></tr>
+<tr><td>2</td><td>Teman B</td><td class="sig">hadir~</td></tr>
+<tr><td>3</td><td>Teman C</td><td class="sig">hadir~</td></tr>
+<tr class="me"><td>4</td><td><b>Kamu</b></td><td class="sig">...?</td></tr></table>
+</div>
+</div></div></header>
+
+<main>
+<section class="band" id="cek"><div class="in">
+<h2>Cek diri, tanpa dihakimi</h2>
+<p class="lead">Enam pertanyaan. Jawabanmu tidak dikirim atau disimpan di mana pun, jadi jujur saja.</p>
+<div class="panel" id="quiz" aria-live="polite"></div>
+</div></section>
+
+<section class="band yellow" id="nolak"><div class="in">
+<h2>Nggak enak nolak teman? Pakai kalimat ini.</h2>
+<p class="lead">Pilih situasi dan gaya bicaramu, lalu salin atau kirim balasannya.</p>
+<div class="panel split">
+<div><h3>Temanmu bilang...</h3><div class="opts" id="sit"></div></div>
+<div><h3>Gaya balasan</h3><div class="opts three" id="tone"></div>
+<p class="chat" id="reply" aria-live="polite"></p>
+<div class="row"><button id="copy">Salin</button><a class="btn alt" id="wa" target="_blank" rel="noopener">Kirim lewat WhatsApp</a></div></div>
+</div></div></section>
+
+<section class="band blue" id="janji"><div class="in">
+<h2>Satu janji, tujuh hari</h2>
+<p class="lead">Nggak perlu langsung sempurna. Pilih satu kebiasaan, bagikan kartunya, dan tandai setiap hari yang berhasil.</p>
+<div class="panel split">
+<div>
+<label for="name">Nama panggilan (opsional)</label><input type="text" id="name" maxlength="24" autocomplete="off">
+<h3 style="margin-top:24px">Aku akan...</h3><div class="opts" id="pledges"></div>
+</div>
+<div>
+<canvas id="card" width="1080" height="1350" role="img" aria-label="Kartu janji"></canvas>
+<div class="row" style="justify-content:center"><button id="share">Bagikan kartu</button><button class="alt" id="save">Unduh</button></div>
+<h3 style="margin-top:28px">Progres 7 hari</h3><div class="days" id="days"></div>
+<p class="small" id="dayMsg" aria-live="polite"></p>
+<p class="small">Nama, janji, dan progres hanya tersimpan di browser ini.</p>
+</div>
+</div>
+<div class="row" id="formRow" hidden><a class="btn" id="form" target="_blank" rel="noopener">Ceritakan pengalamanmu</a></div>
+</div></section>
+
+<section class="band" id="data"><div class="in">
+<h2>Kita tahu itu salah, tapi tetap melakukannya</h2>
+<p class="lead">Angka berikut berasal dari Survei Penilaian Integritas (SPI) Pendidikan 2024 KPK, dikutip melalui pemberitaan media.</p>
+<div id="stats"></div>
+<p class="small src">Sumber: <a href="https://data.goodstats.id/statistic/ini-dia-bentuk-kecurangan-yang-banyak-dilakukan-mahasiswa-indonesia-Frrim">GoodStats, 22 Mei 2025</a> (tiga angka pertama) dan <a href="https://www.detik.com/edu/sekolah/d-7885211/kpk-rilis-survei-integritas-pendidikan-2024-guru-dosen-banyak-yang-telat-bolos">detikEdu, 25 April 2025</a> (keterlambatan).</p>
+</div></section>
+
+<section class="band yellow"><div class="in">
+<blockquote>“Aku juga melakukan, sebelahku melakukan, teman-temanku melakukan,” jadi kayak diwajarkan gitu.</blockquote>
+<p class="lead">Mahasiswa S1 Rekayasa Perangkat Lunak, Telkom University, dalam wawancara kami. Menurutnya, perubahan dimulai dari diri sendiri: sadar dulu, lalu ubah kebiasaannya.</p>
+</div></section>
+</main>
+
+<footer class="band blue"><div class="in">
+<h3>Civic Integrity: Gerakan Mahasiswa Membangun Budaya Antikorupsi</h3>
+<p class="lead">Proyek sosial mahasiswa untuk mata kuliah Kewarganegaraan, Telkom University. Situs ini bukan situs resmi KPK maupun universitas.</p>
+</div></footer>
+
+<script>
+{
+// Tempel tautan Google Form di sini agar tombol umpan balik muncul.
+const FORM_URL='';
+
+const $=id=>document.getElementById(id);
+const el=(tag,text,props={})=>Object.assign(document.createElement(tag),{textContent:text},props);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('mda-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('mda-'+k,JSON.stringify(v))}catch{}}};
+
+const PLEDGES=['Datang 10 menit sebelum kelas','Tidak titip atau dititipi absen','Belajar sebelum ujian, tanpa contekan','Mengerjakan tugasku sendiri','Mencantumkan sumber di setiap tugas','Berani menolak ajakan curang'];
+let name=String(store.get('name','')),pledge=store.get('pledge',0),days=store.get('days',[]);
+if(!PLEDGES[pledge])pledge=0;
+if(!Array.isArray(days))days=[];
+
+// Cek diri: tiap pertanyaan terhubung ke satu janji
+const QS=[['Seberapa sering kamu datang terlambat ke kelas?',0],['Seberapa sering kamu titip absen atau mengabsenkan teman?',1],['Seberapa sering kamu mencontek saat kuis atau ujian?',2],['Seberapa sering tugasmu dikerjakan orang lain?',3],['Seberapa sering kamu menyalin tulisan tanpa mencantumkan sumber?',4],['Seberapa sering kamu ikut curang karena nggak enak menolak teman?',5]];
+let ans=[];
+function quiz(focus){
+  const q=$('quiz'),i=ans.length;q.replaceChildren();
+  let head;
+  if(i<QS.length){
+    q.append(el('span',`Pertanyaan ${i+1} dari ${QS.length}`),el('progress','',{max:QS.length,value:i}));
+    head=el('h3',QS[i][0]);
+    const o=el('div','',{className:'opts three'});
+    ['Tidak pernah','Kadang-kadang','Sering'].forEach((t,v)=>o.append(el('button',t,{onclick(){ans.push(v);quiz(true)}})));
+    q.append(head,o);
+    if(i){const r=el('div','',{className:'row'});r.append(el('button','Kembali',{className:'alt',onclick(){ans.pop();quiz(true)}}));q.append(r)}
+  }else{
+    const sum=ans.reduce((a,b)=>a+b,0),p=sum?QS[ans.indexOf(Math.max(...ans))][1]:5;
+    head=el('h3',sum===0?'Kebiasaanmu sudah kuat. Sekarang tularkan.':sum<5?'Sudah cukup baik, tinggal satu dua kebiasaan.':'Terima kasih sudah jujur. Itu langkah pertamanya.');
+    q.append(head,el('p',sum===0?'Temanmu mungkin butuh satu orang yang berani menolak duluan. Orang itu bisa kamu.':'Kamu tidak harus bersih dulu untuk mulai berubah. Dari jawabanmu, langkah yang paling pas untuk dimulai:',{className:'lead'}),el('p',PLEDGES[p],{className:'chat'}));
+    const r=el('div','',{className:'row'});
+    r.append(el('button','Jadikan janjiku',{onclick(){setPledge(p);$('janji').scrollIntoView()}}),el('button','Ulangi',{className:'alt',onclick(){ans=[];quiz(true)}}));q.append(r);
+  }
+  if(focus){head.tabIndex=-1;head.focus({preventScroll:true})}
+}
+
+const SITS=[
+['“Titip absen dong, aku nggak masuk.”',['Waduh, aku lagi berhenti titip-titipan absen nih. Tapi nanti catatannya aku kirim, ya!','Maaf, aku nggak bisa absenin kamu. Kalau memang berhalangan, coba izin ke dosennya langsung.','Semoga urusanmu lancar, ya. Aku nggak bisa bantu absen, tapi aku bisa ceritain materi hari ini.']],
+['“Nanti pas ujian bagi jawaban, ya.”',['Jangan pas ujian, deh. Mending malam ini belajar bareng, gas?','Maaf, aku nggak kasih jawaban waktu ujian. Kita berdua bisa kena masalah.','Aku ngerti kamu khawatir. Bagian mana yang susah? Aku bantu jelasin sebelum ujian.']],
+['“Kerjain tugasku dong, nanti aku bayar.”',['Simpan uangnya buat jajan, haha. Sini aku temenin ngerjain.','Maaf, aku nggak terima joki. Tugas itu harus kamu kerjakan sendiri.','Kelihatannya kamu lagi keteteran. Yuk kita pecah tugasnya, aku temani mulai.']],
+['“Masukin namaku ya, walau aku nggak ikut kerja.”',['Boleh, tapi ambil satu bagian dulu, ya. Masih ada yang kosong nih!','Nama yang masuk hanya yang ikut mengerjakan. Kamu mau ambil bagian mana?','Kalau lagi sibuk, bilang saja. Kita cari bagian yang masih sanggup kamu kerjakan.']]];
+let sit=0,tone=0;
+function pick(box,items,cur,fn){$(box).replaceChildren(...items.map((t,i)=>{const b=el('button',t,{onclick(){fn(i);$(box).children[i].focus()}});b.setAttribute('aria-pressed',i===cur);return b}))}
+function reply(){
+  pick('sit',SITS.map(s=>s[0]),sit,i=>{sit=i;reply()});
+  pick('tone',['Santai','Tegas','Peduli'],tone,i=>{tone=i;reply()});
+  const t=SITS[sit][1][tone];$('reply').textContent=t;$('wa').href='https://wa.me/?text='+encodeURIComponent(t);$('copy').textContent='Salin';
+}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('reply').textContent);$('copy').textContent='Tersalin'}catch{getSelection().selectAllChildren($('reply'));$('copy').textContent='Teks dipilih, salin manual'}};
+
+function wrap(c,text,x,y,w,lh){let line='';for(const word of text.split(' ')){const n=line?line+' '+word:word;if(c.measureText(n).width>w&&line){c.fillText(line,x,y);y+=lh;line=word}else line=n}c.fillText(line,x,y);return y}
+function draw(){
+  const c=$('card').getContext('2d'),F='"Familjen Grotesk",sans-serif';
+  c.fillStyle='#ffe14a';c.fillRect(0,0,1080,1350);
+  c.fillStyle='#122a86';c.fillRect(104,134,900,1110);
+  c.fillStyle='#fff';c.fillRect(80,110,900,1110);
+  c.fillStyle='#1b3fc4';c.fillRect(80,110,900,130);
+  c.fillStyle='#fff';c.font='700 50px '+F;c.fillText('Mulai dari Aku',130,193);
+  c.fillStyle='#141a33';c.font='500 44px '+F;c.fillText('Selama 7 hari, aku akan',130,350);
+  c.font='700 88px '+F;wrap(c,PLEDGES[pledge],130,470,800,98);
+  c.strokeStyle='#b9c4ec';c.lineWidth=4;
+  for(let i=0;i<7;i++){c.strokeRect(132+i*116,850,96,96);if(days[i]){c.fillStyle='#1b3fc4';c.fillRect(132+i*116,850,96,96)}}
+  c.fillStyle='#1b3fc4';c.font='600 110px Caveat,cursive';c.fillText(name.trim()||'Aku',130,1090,800);
+  c.beginPath();c.moveTo(130,1120);c.lineTo(930,1120);c.stroke();
+  c.fillStyle='#141a33';c.font='500 34px '+F;c.fillText('Gerakan Mahasiswa Antikorupsi',130,1180);
+  $('card').setAttribute('aria-label','Kartu janji: selama 7 hari, aku akan '+PLEDGES[pledge]);
+}
+function setPledge(i){if(i!==pledge){days=[];store.set('days',days)}pledge=i;store.set('pledge',i);render()}
+function render(){
+  pick('pledges',PLEDGES,pledge,setPledge);
+  $('days').replaceChildren(...Array.from({length:7},(_,i)=>{const b=el('button',i+1,{onclick(){days[i]=!days[i];store.set('days',days);render();$('days').children[i].focus()}});b.setAttribute('aria-label','Hari '+(i+1));b.setAttribute('aria-pressed',!!days[i]);return b}));
+  const n=days.filter(Boolean).length;
+  $('dayMsg').textContent=n===7?'Tujuh hari selesai. Ajak satu teman untuk mulai juga.':n?`${n} dari 7 hari berhasil.`:'Ketuk angka setelah kamu menepati janji hari itu.';
+  draw();
+}
+$('name').value=name;$('name').oninput=e=>{name=e.target.value;store.set('name',name);draw()};
+const blob=()=>new Promise(r=>$('card').toBlob(r,'image/png'));
+async function save(){const u=URL.createObjectURL(await blob());const a=el('a','',{href:u,download:'janji-mulai-dari-aku.png'});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+$('save').onclick=save;
+$('share').onclick=async()=>{
+  const f=new File([await blob()],'janji-mulai-dari-aku.png',{type:'image/png'}),d={files:[f],text:'Ini janjiku selama 7 hari. Kamu berani mulai juga? '+location.href.split('#')[0]};
+  if(navigator.canShare?.(d)){try{await navigator.share(d)}catch(e){if(e.name!=='AbortError')save()}}else save();
+};
+
+$('stats').innerHTML=[['57,87%',57.87,'mahasiswa mengaku tetap menyontek meski sadar itu salah'],['51,57%',51.57,'menyontek karena melihat teman melakukannya'],['26,05%',26.05,'tidak punya keberanian menolak ajakan menyontek dari teman'],['84%',84,'mahasiswa terlambat hadir di kelas']].map(([n,w,t])=>`<div class="stat"><strong>${n}</strong><div>${t}<div class="bar"><i style="width:${w}%"></i></div></div></div>`).join('');
+if(FORM_URL){$('form').href=FORM_URL;$('formRow').hidden=false}
+quiz();reply();render();
+Promise.all([document.fonts.load('700 50px "Familjen Grotesk"'),document.fonts.load('500 44px "Familjen Grotesk"'),document.fonts.load('600 110px Caveat')]).then(draw).catch(()=>{});
+}
+</script>
+</body>
+</html>

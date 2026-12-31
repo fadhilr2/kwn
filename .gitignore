@@ -1,0 +1,7 @@
+# Berkas mentah tugas: jangan ikut terpublikasi
+*.txt
+*.mp4
+*.mov
+*.m4a
+*.mp3
+.claude/
